@@ -1,0 +1,24 @@
+{
+  "name": "Secretária em Foco - Unimed Dracena",
+  "short_name": "Sec. Foco",
+  "description": "Gestão de pontuação para o programa de incentivo de secretárias.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#00965e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Unimed_Logo.svg/2560px-Unimed_Logo.svg.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Unimed_Logo.svg/2560px-Unimed_Logo.svg.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
